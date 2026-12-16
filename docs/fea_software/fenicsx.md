@@ -20,7 +20,7 @@ The latest stable release is FEniCSx 0.12 (December 2026). Installation instruct
 Create and activate a Conda environment:
 
 ```bash
-conda create -n fenicsx-env -c conda-forge fenics-dolfinx mpich pyvista gmsh
+conda create -n fenicsx-env -c conda-forge fenics-dolfinx mpich pyvista python-gmsh
 conda activate fenicsx-env
 ```
 
