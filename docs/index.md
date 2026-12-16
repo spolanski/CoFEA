@@ -70,6 +70,7 @@ GitHub repository <https://github.com/spolanski/CoFEA>
 fea_software/calculix.md
 fea_software/code_aster.md
 fea_software/elmer.md
+fea_software/fenicsx.md
 ```
 
 ```{toctree}
